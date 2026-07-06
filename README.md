@@ -1,5 +1,9 @@
 # Volley Fire AI Keys
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
+[![GitHub stars](https://img.shields.io/github/stars/minwoo19930301/volley-fire-ai-keys?style=social)](https://github.com/minwoo19930301/volley-fire-ai-keys/stargazers)
+
 An API key rotation gateway for AI agents and services.
 
 [Live service](https://volley-fire.ai-keys.workers.dev) ·
